@@ -1,2 +1,2 @@
-# Repositorio-videojuego
+Proyecto_videojuegos_2026_individual
 Juego para mi curso
